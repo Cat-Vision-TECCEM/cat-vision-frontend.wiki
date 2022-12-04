@@ -10,11 +10,13 @@ In order to display the map it is necessary to have a google maps API-KEY, this 
 
 ![image](https://user-images.githubusercontent.com/47044890/205520832-3ff23e46-d1f8-4ebe-9968-90dd7dff60fd.png)
 
-For the map component we consume one backend services (https://catvision-secure.proyectos-vash-tec-cem.net/store,getAllStores) which returns the coordinates where each store is located
+For the map component we consume one backend service (https://catvision-secure.proyectos-vash-tec-cem.net/store/getAllStores) which returns the coordinates where each store is located
 
 ### Orders
 
+For the orders component we consume one backend service to which we have to pass a token and the id of the company with which we are working (https://catvision-secure.proyectos-vash-tec-cem.net/order/getOrders?company_id=1) this returns the orders that the stores have made to the company and have not yet been delivered
 
+![image](https://user-images.githubusercontent.com/47044890/205521104-0f12c8e3-f2b9-4a8d-8f8c-ab45a217753c.png)
 
 ## Stores
 
