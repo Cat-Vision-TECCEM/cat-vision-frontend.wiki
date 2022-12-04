@@ -34,8 +34,19 @@ For the Stores page we consume four backend services (https://catvision-secure.p
 
 ## Add new store
 
+This page helps us so that the company can ask us to add a company in a new place
 
+![image](https://user-images.githubusercontent.com/47044890/205522291-d275b897-80c3-47a1-aad5-e87f26fda9b5.png)
+
+For the New store page we consume one backend service (https://catvision-secure.proyectos-vash-tec-cem.net/store/create) this sends us an email requesting to create a new store.
+
+We also use the google maps API to be able to transform an address to coordinates and that these can be sent for the new store.
 
 ## Add new product
 
+On this page companies can add new SKUs to be identified on the refrigerators.
+
+![image](https://user-images.githubusercontent.com/47044890/205522560-8b7ae047-e724-4f04-bfca-c6b81e7455ed.png)
+
+For the New product page we consume one backend service (https://catvision-secure.proyectos-vash-tec-cem.net/product/create) this sends the information needed to add the new product to the database.
 
