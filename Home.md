@@ -12,11 +12,12 @@ When entering the application, the first view we access is our home screen, whic
 
 ## Products
 
+In the Products section we can find the different services and prices that we offer for our application
 
+![image](https://user-images.githubusercontent.com/47044890/205517919-83577bf9-94a2-4912-af11-cf44c46a138e.png)
 
-![image](https://user-images.githubusercontent.com/47044890/205517570-f24aab55-b851-4d72-8afd-55b1bb1a1b03.png)
+## Team
 
+In the team section we can see the different participants and their respective roles within the application
 
-For the login page we consume two backend services (https://backtest.tecmex-connect.link/auth/signin, https://backtest.tecmex-connect.link/user/userType) which allows us to verify that the user has been successfully authenticated and we can redirect him to his corresponding interface.
-
-
+![image](https://user-images.githubusercontent.com/47044890/205517988-94aacf7a-b1b5-47c5-9bad-b8d6638680af.png)
