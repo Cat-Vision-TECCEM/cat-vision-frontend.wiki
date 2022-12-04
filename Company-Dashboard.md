@@ -24,7 +24,10 @@ On the stores screen we display different KPIs that can be useful to the company
 
 ![image](https://user-images.githubusercontent.com/47044890/205521811-64334176-f789-45c5-b60d-b4cf47f6ff45.png)
 
-For the Stores page we consume four backend services (https://catvision-secure.proyectos-vash-tec-cem.net/store/getAllStores) this returns all the stores that are affiliated with the company, (https://catvision-secure.proyectos-vash-tec-cem.net/store/getProducts?store_id=1) this returns all the products affiliated with the store and company, (https://catvision-secure.proyectos-vash-tec-cem.net/order/getSalesProduct?start_month=01&start_year=2022&store_id=1&end_month=12&end_year=2022) this returns the products that have been sold in each period and their totality in sales,(https://catvision-secure.proyectos-vash-tec-cem.net/order/getOrders?store_id=1&company_id=1) this returns orders between a store and the company
+For the Stores page we consume four backend services (https://catvision-secure.proyectos-vash-tec-cem.net/store/getAllStores) this returns all the stores that are affiliated with the company.
+(https://catvision-secure.proyectos-vash-tec-cem.net/store/getProducts?store_id=1) this returns all the products affiliated with the store and company.
+(https://catvision-secure.proyectos-vash-tec-cem.net/order/getSalesProduct?start_month=01&start_year=2022&store_id=1&end_month=12&end_year=2022) this returns the products that have been sold in each period and their totality in sales.
+(https://catvision-secure.proyectos-vash-tec-cem.net/order/getOrders?store_id=1&company_id=1) this returns orders between a store and the company
 
 ## Add new store
 
