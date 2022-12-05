@@ -16,3 +16,12 @@ When you click on "place an order" on the providers screen, the list of products
 
 
 ***
+## Cart
+
+When you add a product to cart, it'll be displayed by clicking on the cart icon in the upper right corner. here you'll visualice your selected products, the quantity of each product, the total product count, and the total cart count. You can also delete cart items.
+Finally when you click on "place order" button your order is sent to the corresponding company.
+
+**It is important to mention that the "place order" functionality is still under development!**
+
+
+![image](https://user-images.githubusercontent.com/80431757/205536098-c3f24362-242c-45b8-84b1-f37adc22d05b.png)
