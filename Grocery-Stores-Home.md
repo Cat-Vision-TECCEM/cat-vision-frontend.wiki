@@ -14,7 +14,7 @@ When you click on "place an order" on the providers screen, the list of products
 
 ![image](https://user-images.githubusercontent.com/80431757/205535136-014d0f73-04f8-4ee2-b962-76511a22d939.png) 
 
-For the Products-List page we consume a backend service (https://catvision-secure.proyectos-vash-tec-cem.net/product/get-all) this returns all the products that a company have, it receives the company id.
+For the Products-List page we consume a backend service (https://catvision-secure.proyectos-vash-tec-cem.net/product/get-all?[company_id=1](https://catvision-secure.proyectos-vash-tec-cem.net/order/getOrders?company_id=1)) this returns all the products that a company have, it receives the company id.
 
 
 ***
